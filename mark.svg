@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Ridgeline: Downhill</title>
+  <desc id="desc">微倾的黑色车把横跨前景，白色山路向远处转弯。</desc>
+  <defs>
+    <mask id="tile" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256">
+      <rect width="256" height="256" rx="56" fill="#fff"/>
+    </mask>
+  </defs>
+  <g mask="url(#tile)">
+    <rect width="256" height="256" fill="#fff"/>
+    <path id="bend" fill="#000" d="M-6-5H262V139C209 109 108 115 126 97C141 82 203 77 202 50C201 23 124 22 73 32C165 30 198 48 141 66C71 88 36 94-6 123Z"/>
+    <path id="handlebar" fill="#000" transform="rotate(8 128 161)" d="M-18 120H39C55 120 60 124 76 136Q98 153 118 153H138Q158 153 180 136C196 124 201 120 217 120H274V151H217Q210 151 199 159Q176 177 145 179L151 289H105L111 179Q80 177 57 159Q46 151 39 151H-18Z"/>
+  </g>
+</svg>
